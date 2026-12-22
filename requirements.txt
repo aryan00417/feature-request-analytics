@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+jupyter
+google-play-scraper
+# added later for the backend phase:
+ fastapi
+uvicorn
+ #python-multipart
+sentence-transformers
